@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Delay Vector Radio</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1 id="playlist-name">Delay Vector Radio</h1>
+      <button id="theme-toggle" aria-label="Toggle theme">
+        <span class="theme-icon" id="theme-icon">◑</span>
+      </button>
+    </header>
+
+    <main>
+      <div id="now-playing-section">
+        <div id="track-display">
+          <div class="equalizer" id="equalizer" aria-hidden="true">
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+          </div>
+          <p id="track-title" class="track-title">Loading…</p>
+        </div>
+        <p id="status-message" class="status-message" hidden></p>
+      </div>
+
+      <div id="progress-section">
+        <input type="range" id="progress-bar" min="0" max="100" value="0" step="0.1" aria-label="Seek" />
+        <div class="time-display">
+          <span id="current-time">0:00</span>
+          <span id="duration">0:00</span>
+        </div>
+      </div>
+
+      <div id="controls">
+        <button id="prev-btn" aria-label="Previous track" disabled>⏮</button>
+        <button id="play-btn" aria-label="Play" disabled>▶</button>
+        <button id="next-btn" aria-label="Next track" disabled>⏭</button>
+      </div>
+
+      <div id="volume-section">
+        <label for="volume-slider" class="volume-label">♪</label>
+        <input type="range" id="volume-slider" min="0" max="1" value="0.7" step="0.01" aria-label="Volume" />
+      </div>
+
+      <div id="empty-state" hidden>
+        <p>No tracks available right now.</p>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

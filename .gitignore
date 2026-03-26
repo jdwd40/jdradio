@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment (keep .env.example tracked)
+.env
+.env.local
+.env.*.local
+
+# Build / caches
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Logs & OS
+*.log
+.DS_Store
